@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/ut_diagram.jpg)
+![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/ut-high-level-diagram.jpg)
 
 # User Personas
 ## Help Seeker:
