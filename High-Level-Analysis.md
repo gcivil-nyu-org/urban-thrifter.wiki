@@ -15,7 +15,7 @@ User Persona: Help Seeker \
 Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a help seeker will also have the ability to add up to 3 resource categories to their watchlist in order to receive notifications when the desired item is available.
 ## Registration
 User Persona: Donor \
-Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a donor will have to provide a drop off location which can be edited later on
+Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a donor will have to provide a drop off location which can be edited later on.
 ## Edit Profile
 User Persona: Help Seeker\
 Once a help seeker account is created, the user will have the ability to edit their registration information. This includes changing their password, email/phone number. If a user wishes to change their associated email/phone number, they will have to verify the new email address/phone number.
