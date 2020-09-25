@@ -22,3 +22,24 @@ Logging in requires a username and password. If the credentials do not match, th
 ## Delete Account
 User Persona: Help Seeker and Donor \
 Each registered user will have the ability to delete their account, removing all data associated with their profile.
+## Access Interactive Map
+User Persona: Help Seeker \
+The help seeker will have access to an interactive map that shows existing resources, donations, and other sources. Each marker will clearly state what is being offered. When a request is accepted by the donor, the map will update with a pick up location for the help seeker.
+## Search For Resources Under Different Categories
+User Persona: Help Seeker \
+Since a help seeker may be looking for a specific need, they have the ability to search the existing resource offerings to narrow down their search (using a search bar).
+## Put Categories On Watchlist
+User Persona: Help Seeker \
+A help seeker can change their watchlist by adding or removing categories (limit 3).
+## Receive notification when a new offer on the watchlist is available
+User Persona: Help Seeker \
+A help seeker will be notified when a new offer is added to a category on the user’s watchlist.
+## Reserve The Offer
+User Persona: Help Seeker \
+On the interactive map, a help seeker can click a resource or donation and select to reserve it by choosing an available time slot which will notify the donor of his/her request.
+## Issue Complaint
+User Persona: Help Seeker and Donor \
+A help seeker is allowed to issue a complaint if there was a problem during an interaction with the donor or with picking up the donation. These issues vary from missing drop off times to potentially dangerous scenarios. If a donor receives too many complaints, they may be banned off the platform. The same goes for the other way around, a donor can review the whole process from the resource reservation stage till the resource is collected by the help seeker; this allows the donor to keep track of the resource they have donated and make sure that their donation was properly received. 
+## Chat
+User Persona: Help Seeker and Donor \
+Once an offer has been reserved by the help seeker and accepted by the donor, the two users will have the ability to interact with each other via chat window. Through the chat, the donor and help seeker can interact and coordinate further about the donation process. (For example, the donor and help seeker can agree on a location based on their comfort level or the help seeker can get to know more about the resource that has been reserved). 
