@@ -18,10 +18,10 @@ User Persona: Donor \
 Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a donor will have to provide a drop off location which can be edited later on.
 ## Edit Profile
 User Persona: Help Seeker\
-Once a help seeker account is created, the user will have the ability to edit their registration information. This includes changing their password, email/phone number. If a user wishes to change their associated email/phone number, they will have to verify the new email address/phone number.
+Once a help seeker account is created, the user will have the ability to edit their registration information. This includes changing their password or email/phone number. If a user wishes to change their associated email/phone number, they will have to verify the new email address/phone number.
 ## Edit Profile
 User Persona: Donor \
-Once a donor account is created, the user will have the ability to edit their registration information. This includes changing their password, email/phone number. If a user wishes to change their associated email/phone number, they will have to verify the new email address/phone number. Additionally, donors will have the ability to change their drop off location here.
+Once a donor account is created, the user will have the ability to edit their registration information. This includes changing their password, email/phone number, or drop off location. If a user wishes to change their associated email/phone number, they will have to verify the new email address/phone number. 
 ## Login
 User Persona: Help Seeker and Donor \
 Logging in requires a username and password. If the credentials do not match, the login fails.
