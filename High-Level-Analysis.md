@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-![](https://drive.google.com/file/d/1fasCuEy2QAt3VWuxeYQ1ECgD7fMTpzDT/view?usp=sharing)
+![](http://drive.google.com/uc?export=view&id=1fasCuEy2QAt3VWuxeYQ1ECgD7fMTpzDT)
 # User Personas
 ## Help Seeker:
 An individual who would like to look up and reserve resources or would like to add resource categories in their wishlist, file complaints regarding specific donation
