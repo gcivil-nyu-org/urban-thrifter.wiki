@@ -2,9 +2,9 @@
 ![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/ut-high-level-diagram.jpg)
 
 # User Personas
-## Help Seeker:
+## Help Seeker
 An individual who would like to look up and reserve resources or add resource categories in their wishlist, file complaints regarding specific donation
-## Donor:
+## Donor
 An individual or an organization who would like to post details about the resources and confirm the reservation, file complaints regarding specific donation
 ## Administrator
 An individual who help with account management, send warnings and exercise rule when help seeker/ donor fails to comply with the user agreement
