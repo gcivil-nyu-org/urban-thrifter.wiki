@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-![](http://drive.google.com/uc?export=view&id=1fasCuEy2QAt3VWuxeYQ1ECgD7fMTpzDT)
+![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/ut_diagram.jpg)
 # User Personas
 ## Help Seeker:
 An individual who would like to look up and reserve resources or would like to add resource categories in their wishlist, file complaints regarding specific donation
