@@ -10,3 +10,4 @@ An individual who help with account management, send warnings and exercise rule 
 
 # Epics
 ## Register
+### User Persona: Help Seeker and Donor
