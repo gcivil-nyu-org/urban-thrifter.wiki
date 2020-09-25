@@ -49,12 +49,6 @@ Once an account is created by the donor, if the donor is willing to donate a res
 ## Photo Confirmation Of Dropoff
 User Persona: Donor \
 After the donor drops off the resource at the specified location, a picture can be taken and posted. This works as a form of confirmation that the resource has been dropped at the specified location and details of the resource can be seen clearly.
-## Post Details About The Donation
-User Persona: Donor \
-Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.
-## Optional photo of drop off resource and confirm drop off completion
-User Persona: Donor \
-After the donor drops off the resource at the specified location, a picture can be taken and posted. This works as a form of confirmation that the resource has been dropped at the specified location and details of the resource can be seen clearly.
 ## Manage The Infrastructure
 User Persona: Admin \
 Admin have the responsibility to maintain the app’s functioning. If something breaks, the administrator is responsible for correcting things up.
