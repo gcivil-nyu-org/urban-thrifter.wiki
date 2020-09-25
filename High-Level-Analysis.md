@@ -12,10 +12,10 @@ An individual who help with account management, send warnings and exercise rule 
 # Epics
 ## Register
 User Persona: Help Seeker and Donor \
-Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a donor will have to provide a drop off location which can be edited later on. On the other hand, a help seeker will also have the ability to add up to 3 resource categories to their watchlist in order to receive notifications when a desired item is available.
+Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a donor will have to provide a drop off location which can be edited later on. On the other hand, a help seeker will also have the ability to add up to 3 resource categories to their watchlist in order to receive notifications when the desired item is available.
 ## Edit Profile
 User Persona: Help Seeker and Donor \
-Once an account is created, the user will have the ability to edit their registration information. This includes changing their password, email or phone number. If a user wishes to change their associated email/phone number, they will have to verify said new email address/phone number. Donors will also have the ability to change their drop off location here.
+Once an account is created, the user will have the ability to edit their registration information. This includes changing their password, email/phone number. If a user wishes to change their associated email/phone number, they will have to verify the new email address/phone number. Donors will also have the ability to change their drop off location here.
 ## Login
 User Persona: Help Seeker and Donor \
 Logging in requires a username and password. If the credentials do not match, the login fails.
@@ -24,7 +24,7 @@ User Persona: Help Seeker and Donor \
 Each registered user will have the ability to delete their account, removing all data associated with their profile.
 ## Access Interactive Map
 User Persona: Help Seeker \
-The help seeker will have access to an interactive map that shows existing resources, donations, and other sources. Each marker will clearly state what is being offered. When a request is accepted by the donor, the map will update with a pick up location for the help seeker.
+The help seeker will have access to an interactive map that shows existing resources, donations, and other sources. Each marker will clearly state what is being offered. When a request is accepted by the donor, the map will update with a pickup location for the help seeker.
 ## Search For Resources Under Different Categories
 User Persona: Help Seeker \
 Since a help seeker may be looking for a specific need, they have the ability to search the existing resource offerings to narrow down their search (using a search bar).
@@ -42,4 +42,8 @@ User Persona: Help Seeker and Donor \
 A help seeker is allowed to issue a complaint if there was a problem during an interaction with the donor or with picking up the donation. These issues vary from missing drop off times to potentially dangerous scenarios. If a donor receives too many complaints, they may be banned off the platform. The same goes for the other way around, a donor can review the whole process from the resource reservation stage till the resource is collected by the help seeker; this allows the donor to keep track of the resource they have donated and make sure that their donation was properly received. 
 ## Chat
 User Persona: Help Seeker and Donor \
-Once an offer has been reserved by the help seeker and accepted by the donor, the two users will have the ability to interact with each other via chat window. Through the chat, the donor and help seeker can interact and coordinate further about the donation process. (For example, the donor and help seeker can agree on a location based on their comfort level or the help seeker can get to know more about the resource that has been reserved). 
+Once an offer has been reserved by the help seeker and accepted by the donor, the two users will have the ability to interact with each other via the chat window. Through the chat, the donor and help seeker can interact and coordinate further about the donation process. (For example, the donor and help seeker can agree on a location-based on their comfort level or the help seeker can get to know more about the resource that has been reserved).
+
+## Post details about the donation
+User Persona: Donor \
+Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.	
