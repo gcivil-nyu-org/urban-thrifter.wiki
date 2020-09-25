@@ -43,7 +43,7 @@ A help seeker is allowed to issue a complaint if there was a problem during an i
 ## Chat
 User Persona: Help Seeker and Donor \
 Once an offer has been reserved by the help seeker and accepted by the donor, the two users will have the ability to interact with each other via the chat window. Through the chat, the donor and help seeker can interact and coordinate further about the donation process. (For example, the donor and help seeker can agree on a location-based on their comfort level or the help seeker can get to know more about the resource that has been reserved).
-## Post Details About the Donation
+## Post Details About The Donation
 User Persona: Donor \
 Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.
 ## Photo Confirmation Of Dropoff
