@@ -10,5 +10,5 @@ An individual who help with account management, send warnings and exercise rule 
 
 # Epics
 ## Register
-User Persona: Help Seeker and Donor
+User Persona: Help Seeker and Donor\
 Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a help seeker will also have the ability to add resource categories up to 3 to their watchlist in order to receive notifications when a desired item is available. On the other hand, a donor will have to provide a drop off location which can be edited later on.
