@@ -43,30 +43,27 @@ A help seeker is allowed to issue a complaint if there was a problem during an i
 ## Chat
 User Persona: Help Seeker and Donor \
 Once an offer has been reserved by the help seeker and accepted by the donor, the two users will have the ability to interact with each other via the chat window. Through the chat, the donor and help seeker can interact and coordinate further about the donation process. (For example, the donor and help seeker can agree on a location-based on their comfort level or the help seeker can get to know more about the resource that has been reserved).
-
-## Post details about the donation
+## Post Details About the Donation
+User Persona: Donor \
+Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.
+## Photo Confirmation Of Dropoff
+User Persona: Donor \
+After the donor drops off the resource at the specified location, a picture can be taken and posted. This works as a form of confirmation that the resource has been dropped at the specified location and details of the resource can be seen clearly.
+## Post Details About The Donation
 User Persona: Donor \
 Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.
 ## Optional photo of drop off resource and confirm drop off completion
 User Persona: Donor \
 After the donor drops off the resource at the specified location, a picture can be taken and posted. This works as a form of confirmation that the resource has been dropped at the specified location and details of the resource can be seen clearly.
-
-## Post details about the donation
-User Persona: Donor \
-Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.
-## Optional photo of drop off resource and confirm drop off completion
-User Persona: Donor \
-After the donor drops off the resource at the specified location, a picture can be taken and posted. This works as a form of confirmation that the resource has been dropped at the specified location and details of the resource can be seen clearly.
-
-## Manage the infrastructure
+## Manage The Infrastructure
 User Persona: Admin \
 Admin have the responsibility to maintain the app’s functioning. If something breaks, the administrator is responsible for correcting things up.
-## Issue warning after three strikes (automatic if possible)
+## Issue Warning
 User Persona: Admin \
 If users do not show up for the donation for three times, the administrator sends a warning (automatic if possible) that the user’s account may be deactivated or deleted.
-## Deactivate or Delete user
+## Deactivate Or Delete User
 User Persona: Admin \
 If users do not comply with any of our policies (say do not show up for a donation trade(?) frequently) after a warning has been sent, the administrator deletes the user’s account.
-## Address complaints
+## Address Complaints
 User Persona: Admin \
 If complaints of users (donors or help seekers) arrive in the form of posts, administrators notice the new posts and communicate with the users to solve the problem (via messaging within the app or email)
