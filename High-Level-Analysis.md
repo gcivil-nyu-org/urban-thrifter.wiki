@@ -31,7 +31,7 @@ Since a help seeker may be looking for a specific need, they have the ability to
 ## Put Categories On Watchlist
 User Persona: Help Seeker \
 A help seeker can change their watchlist by adding or removing categories (limit 3).
-## Receive notification when a new offer on the watchlist is available
+## Receive Notifications
 User Persona: Help Seeker \
 A help seeker will be notified when a new offer is added to a category on the user’s watchlist.
 ## Reserve The Offer
