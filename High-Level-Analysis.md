@@ -46,4 +46,27 @@ Once an offer has been reserved by the help seeker and accepted by the donor, th
 
 ## Post details about the donation
 User Persona: Donor \
-Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.	
+Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.
+## Optional photo of drop off resource and confirm drop off completion
+User Persona: Donor \
+After the donor drops off the resource at the specified location, a picture can be taken and posted. This works as a form of confirmation that the resource has been dropped at the specified location and details of the resource can be seen clearly.
+
+## Post details about the donation
+User Persona: Donor \
+Once an account is created by the donor, if the donor is willing to donate a resource then details of the donation such as the photo, resource name, and quantity can be posted. Also, a dropoff location will be specified where the donor is willing to leave the resource.
+## Optional photo of drop off resource and confirm drop off completion
+User Persona: Donor \
+After the donor drops off the resource at the specified location, a picture can be taken and posted. This works as a form of confirmation that the resource has been dropped at the specified location and details of the resource can be seen clearly.
+
+## Manage the infrastructure
+User Persona: Admin \
+Admin have the responsibility to maintain the app’s functioning. If something breaks, the administrator is responsible for correcting things up.
+## Issue warning after three strikes (automatic if possible)
+User Persona: Admin \
+If users do not show up for the donation for three times, the administrator sends a warning (automatic if possible) that the user’s account may be deactivated or deleted.
+## Deactivate or Delete user
+User Persona: Admin \
+If users do not comply with any of our policies (say do not show up for a donation trade(?) frequently) after a warning has been sent, the administrator deletes the user’s account.
+## Address complaints
+User Persona: Admin \
+If complaints of users (donors or help seekers) arrive in the form of posts, administrators notice the new posts and communicate with the users to solve the problem (via messaging within the app or email)
