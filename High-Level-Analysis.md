@@ -40,9 +40,14 @@ A help seeker can change their watchlist by adding or removing categories (limit
 ## Receive Notifications
 User Persona: Help Seeker \
 A help seeker will be notified when a new offer is added to a category on the user’s watchlist.
+
+User Persona: Donor \
+Donor will receive notification of the reservation made by the help seeker
+
 ## Reserve The Offer
 User Persona: Help Seeker \
-On the interactive map, a help seeker can click a resource or donation and select to reserve it by choosing an available time slot which will notify the donor of his/her request.
+On the interactive map, a help seeker can click a resource or donation and select to reserve it by choosing an available time slot
+
 ## Issue Complaint
 User Persona: Help Seeker \
 A help seeker is allowed to issue a complaint if there was a problem during an interaction with the donor or with picking up the donation. These issues vary from missing drop off times to potentially dangerous scenarios. If a donor receives too many complaints, they may be banned off the platform. 
