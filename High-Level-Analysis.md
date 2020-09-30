@@ -14,7 +14,9 @@ An individual who help with account management, send warnings and exercise rule 
 User Persona: Help Seeker \
 Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a help seeker will also have the ability to add up to 3 resource categories to their watchlist in order to receive notifications when the desired item is available.
 ### Activity diagram
-<--! TODO: Sesha: Insert diagram -->
+![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/RegistrationDiagram.png)
+
+
 User Persona: Donor \
 Registering includes actions such as creating a unique username, password, and verifying their email/phone number. While registering, a donor will have to provide a drop off location which can be edited later on.
 ## Edit Profile
