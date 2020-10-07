@@ -5,4 +5,4 @@
 ## Watchlist
 ![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/diagrams/scenario_3.jpg)
 ## Complaint Management
-![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/diagrams/scenario_4.jpg)
+![](https://github.com/gcivil-nyu-org/urban-thirfter/blob/develop/diagrams/scenario_4.png)
